@@ -26,6 +26,7 @@ Work on the editor in a browser against the mock: `cd ui && python3 -m http.serv
 - `plugin/src/params.rs`: the parameters. Their defaults come from `Settings::default()`, and `settings()` turns them into the engine's `Settings`.
 - `plugin/src/lib.rs`: host plumbing, plugin IDs and `PAGE` (title, window size, version).
 - `plugin/src/editor.rs`, `bridge.rs`: the webview editor and its message bridge. Don't add another channel to `editor.rs`; use `WebEditor::with_feed`.
+- `packaging/halfwit.rb`: the cask template `starzonmyarmz/homebrew-tap` renders from each release.
 - `plugin/tests/`: engine tests, golden renders in `golden/` and real DI recordings in `di/`. `support/` has the WAV and golden helpers.
 - `ui/index.html`: the whole editor, compiled into the plugin, with a hand-written mock bridge (`mockBridge()`) for running it in a browser.
 - `xtask/`, `bundler.toml`: nice-plug's bundler.
