@@ -84,9 +84,30 @@ of the guitar track.
 
 ## Installing
 
-Download the zip from
-[Releases](https://github.com/starzonmyarmz/halfwit/releases) and follow
-`INSTALL.txt` inside it.
+On macOS, with [Homebrew](https://brew.sh):
+
+```sh
+brew install --cask starzonmyarmz/tap/halfwit
+```
+
+The cask installs the VST3 and CLAP plugins and clears the quarantine
+flag, so macOS lets your DAW load them. If you installed Halfwit from
+the zip before, delete `Halfwit.vst3` and `Halfwit.clap` from
+`~/Library/Audio/Plug-Ins` first: Homebrew won't install over them.
+
+To install all of my plugins at once, trust the tap first, so Homebrew
+can load each plugin's cask:
+
+```sh
+brew trust --tap starzonmyarmz/tap
+brew install --cask starzonmyarmz/tap/audio-plugins
+```
+
+On Windows, or without Homebrew, download the zip from
+[Releases](https://github.com/starzonmyarmz/halfwit/releases/latest)
+and follow `INSTALL.txt` inside it. The plugin isn't signed or
+notarized, so macOS may need `xattr -dr com.apple.quarantine` on it
+first; `INSTALL.txt` has the exact command.
 
 ## Built with
 

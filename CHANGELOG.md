@@ -4,6 +4,9 @@ What changed for people using Halfwit, newest first. Code-only work stays in the
 
 ## [Unreleased]
 
+### Added
+- Install it on macOS with Homebrew: `brew install --cask starzonmyarmz/tap/halfwit`, or every plugin at once with the `starzonmyarmz/tap/audio-plugins` cask. The cask clears the quarantine flag, so your DAW loads it without the Terminal step.
+
 ## [0.4.0] - 2026-11-23
 
 ### Changed
